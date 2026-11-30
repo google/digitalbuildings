@@ -1108,3 +1108,22 @@ VAV_SD_DSP_DFSS_DFVSC_HT3DTC_NONCANONICAL_1:
   - zone_air_occupied_heating_temperature_setpoint
   - zone_air_unoccupied_cooling_temperature_setpoint
   - zone_air_unoccupied_heating_temperature_setpoint
+
+VAV_SD_DSP_HWDC_DFSS_NONCANONICAL_1:
+  guid: "c980f86f-c344-4d5a-a8a2-5e4d1f73e631"
+  description: "Single duct, hot water reheat fan-powered terminal unit. Non-standard additions."
+  is_canonical: false
+  implements:
+  - VAV_SD_DSP_HWDC_DFSS
+  uses:
+  - high_limit_supply_air_cooling_flowrate_setpoint
+  - high_limit_supply_air_heating_flowrate_setpoint
+  - low_limit_supply_air_ventilation_flowrate_setpoint
+  - supervisor_control_mode
+  - supervisor_cooling_percentage_command
+  - supervisor_heating_percentage_command
+  - supervisor_run_command
+  - zone_air_occupied_cooling_temperature_setpoint
+  - zone_air_occupied_heating_temperature_setpoint
+  - zone_air_unoccupied_cooling_temperature_setpoint
+  - zone_air_unoccupied_heating_temperature_setpoint
