@@ -6811,3 +6811,42 @@ AHU_SS_SARC_BSPC_ECON_MTM_SFSS_SSPC_DX2SC_EFSS_EFVSC_NONCANONICAL_1:
   - supervisor_supply_air_static_pressure_setpoint
   - supervisor_supply_air_temperature_setpoint
   - supervisor_outside_air_damper_percentage_command
+
+AHU_BSPC_DX2SC_ECONM_EFSS_EFVSC_SFSS_SFVSC_SSPC_SARC_NONCANONICAL_1:
+  guid: "2199cf65-6572-4690-b294-d22305628fcd"
+  description: "Multi-zone, cooling only AHU with two stage compressor, variable speed supply and exhaust fans, and static pressure control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_BSPC_DX2SC_ECONM_EFSS_EFVSC_SFSS_SFVSC_SSPC_SARC
+  uses:
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
+
+AHU_BSPC_DX4SC_ECONM_EFSS_EFVSC_PHWSC_SFSS2X_SFVSC2X_SSPC_SARC_NONCANONICAL_1:
+  guid: "07380714-6cbe-405e-a8e3-4bbac11ccedb"
+  description: "Multi-zone AHU with four stage compressor, preheating, variable speed dual-supply and exhaust fans, and static pressure control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_BSPC_DX4SC_ECONM_EFSS_EFVSC_PHWSC_SFSS2X_SFVSC2X_SSPC_SARC
+  uses:
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
+
+AHU_BSPC_DXSC_ECON_EFSS_EFVSC_PHWSC_SFSS_SFVSC_SSPC_STC_NONCANONICAL_1:
+  guid: "1008bd51-65c5-4bb1-b46e-4847728f2566"
+  description: "Multi-zone AHU with single stage compressor, preheating, variable speed supply and exhaust fans, and static pressure control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_BSPC_DXSC_ECON_EFSS_EFVSC_PHWSC_SFSS_SFVSC_SSPC_STC
+  uses:
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
