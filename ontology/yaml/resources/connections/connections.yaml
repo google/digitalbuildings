@@ -28,5 +28,5 @@ MEASURES:
   description: "Source quantifies attributes of the Target."
 MEASURES_TYPE:
   description: "Source quantifies attributes that are categorized by the Target."
-PARIALLY_AGGREGATES:
+PARTIALLY_AGGREGATES:
   description: "Source combines attributes of the Targets but the Targets' attributes do not fully account for the Source's attributes."
