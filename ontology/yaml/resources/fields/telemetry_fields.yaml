@@ -1711,7 +1711,7 @@ literals:
 - heat_recovery_valve_percentage_command:
     fixed_min: 0
     fixed_max: 100.0
-- heat_recovery_valve_voltage_command
+- heat_recovery_valve_voltage_command:
     flexible_min: 0
     flexible_max: 120.0
 - heat_recovery_return_water_temperature_sensor:
@@ -2079,7 +2079,7 @@ literals:
 - high_limit_discharge_occupied_heating_air_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 94.38948864
-- high_limit_discharge_unoccupied_heating_air_flowrate_setpoint
+- high_limit_discharge_unoccupied_heating_air_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 94.38948864
 - high_limit_zone_air_co_concentration_setpoint:
