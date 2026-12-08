@@ -2064,9 +2064,6 @@ literals:
 - high_limit_outside_air_temperature_setpoint:
     flexible_min: 255.9259259
     flexible_max: 322.037037
-- high_limit_supply_air_temperature_setpoint:
-    flexible_min: 255.9259259
-    flexible_max: 338.7037037
 - high_limit_return_air_co2_concentration_setpoint:
     flexible_min: 0.00005
     flexible_max: 0.005
@@ -2082,6 +2079,9 @@ literals:
 - high_limit_supply_air_heating_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 94.38948864
+- high_limit_supply_air_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - high_limit_zone_air_co_concentration_setpoint:
     flexible_min: 0.00035
     flexible_max: 0.0015
@@ -4430,12 +4430,12 @@ literals:
 - ultraviolet_lamp_run_status:
   - ON
   - OFF
-- user_occupancy_override_status:
+- user_occupancy_override_command:
   - DISABLED
   - ENABLED
   - OCCUPIED
   - UNOCCUPIED
-- user_occupancy_override_command:
+- user_occupancy_override_status:
   - DISABLED
   - ENABLED
   - OCCUPIED
