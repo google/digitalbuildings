@@ -2040,6 +2040,21 @@ literals:
 - high_level_status:
   - PRESENT
   - ABSENT
+- high_limit_discharge_occupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_discharge_unoccupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_discharge_occupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_discharge_unoccupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_heating_water_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - high_limit_illuminance_setpoint:
     flexible_min: 0.0
     flexible_max: 5000.0
@@ -2049,9 +2064,6 @@ literals:
 - high_limit_outside_air_temperature_setpoint:
     flexible_min: 255.9259259
     flexible_max: 322.037037
-- high_limit_zone_air_temperature_setpoint:
-    flexible_min: 255.9259259
-    flexible_max: 308.1481481
 - high_limit_supply_air_temperature_setpoint:
     flexible_min: 255.9259259
     flexible_max: 338.7037037
@@ -2070,18 +2082,6 @@ literals:
 - high_limit_supply_air_heating_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 94.38948864
-- high_limit_discharge_occupied_cooling_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 94.38948864
-- high_limit_discharge_unoccupied_cooling_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 94.38948864
-- high_limit_discharge_occupied_heating_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 94.38948864
-- high_limit_discharge_unoccupied_heating_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 94.38948864
 - high_limit_zone_air_co_concentration_setpoint:
     flexible_min: 0.00035
     flexible_max: 0.0015
@@ -2094,9 +2094,9 @@ literals:
 - high_limit_zone_air_no2_concentration_setpoint:
     fixed_min: 0.0
     flexible_max: 0.0005
-- high_limit_heating_water_temperature_setpoint:
+- high_limit_zone_air_temperature_setpoint:
     flexible_min: 255.9259259
-    flexible_max: 338.7037037
+    flexible_max: 308.1481481
 - high_mixed_air_temperature_alarm:
   - ACTIVE
   - INACTIVE
@@ -2603,27 +2603,30 @@ literals:
 - low_limit_differential_pressure_setpoint:
     flexible_min: -34473.78945
     flexible_max: 344737.8945
+- low_limit_discharge_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_occupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_occupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_unoccupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_unoccupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
 - low_limit_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 0.315451
-- low_limit_discharge_cooling_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 0.315451
-- low_limit_discharge_heating_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 0.315451
-- low_limit_discharge_occupied_cooling_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 0.315451
-- low_limit_discharge_occupied_heating_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 0.315451
-- low_limit_discharge_unoccupied_cooling_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 0.315451
-- low_limit_discharge_unoccupied_heating_air_flowrate_setpoint:
-    flexible_min: 0.0
-    flexible_max: 0.315451
+- low_limit_heating_water_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - low_limit_illuminance_setpoint:
     flexible_min: 0.0
     flexible_max: 5000.0
@@ -2648,6 +2651,9 @@ literals:
 - low_limit_supply_air_static_pressure_setpoint:
     flexible_min: -249.080024
     flexible_max: 249.080024
+- low_limit_supply_air_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - low_limit_supply_air_ventilation_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 94.38948864
@@ -2669,12 +2675,6 @@ literals:
 - low_limit_zone_air_temperature_setpoint:
     flexible_min: 255.9259259
     flexible_max: 308.1481481
-- low_limit_supply_air_temperature_setpoint:
-    flexible_min: 255.9259259
-    flexible_max: 338.7037037
-- low_limit_heating_water_temperature_setpoint:
-    flexible_min: 255.9259259
-    flexible_max: 338.7037037
 - low_mechanical_heating_differential_pressure_alarm:
   - ACTIVE
   - INACTIVE
