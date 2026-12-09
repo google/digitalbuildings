@@ -720,6 +720,21 @@ AHU_DFSS_DSP_ECONZ_HPZC_HTZC:
   - HPZC
   - HTZC
 
+AHU_DFSS_DSP_ECONZ_HPZC_HTZC_CO2M_EFSS_STC:
+  guid: "8451318e-d4a0-44e2-941b-b02aa1185a6a"
+  description: "Single zone AHU with CO2 monitoring and exhaust fan."
+  is_canonical: true
+  implements:
+  - AHU
+  - DFSS
+  - DSP
+  - ECONZ
+  - HPZC
+  - HTZC
+  - CO2M
+  - EFSS
+  - STC
+
 AHU_DFSS_ECONMD_HPZC_HT2ZC:
   guid: "c5fe96b8-66b9-4267-8e7e-e4b2801755ff"
   description: "Single zone AHU with economizer, heat pump, and two stage heating coil."

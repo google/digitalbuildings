@@ -375,6 +375,7 @@ DSP:
   - zone_air_occupied_heating_temperature_setpoint
   - zone_air_unoccupied_cooling_temperature_setpoint
   - zone_air_unoccupied_heating_temperature_setpoint
+  - discharge_air_temperature_setpoint
   uses:
   - zone_air_cooling_temperature_setpoint
   - zone_air_heating_temperature_setpoint
