@@ -10575,17 +10575,17 @@ CFVSC:
   - condensing_fan_run_status
   - condensing_fan_speed_percentage_command
 
-  CFVSC2X:
-    guid: ""
-    description: "Variable speed control for 2 condensing fans."
-    is_abstract: true 
-    uses: 
-    - condensing_fan_run_command_1
-    - condensing_fan_run_command_2
-    - condensing_fan_run_status_1
-    - condensing_fan_run_status_2
-    - condensing_fan_speed_percentage_command_1
-    - condensing_fan_speed_percentage_command_2
+CFVSC2X:
+  guid: "276cd868-5cab-4e4c-9309-54538d384d59"
+  description: "Variable speed control for 2 condensing fans."
+  is_abstract: true 
+  uses: 
+  - condensing_fan_run_command_1
+  - condensing_fan_run_command_2
+  - condensing_fan_run_status_1
+  - condensing_fan_run_status_2
+  - condensing_fan_speed_percentage_command_1
+  - condensing_fan_speed_percentage_command_2
 
 CFVSC3X:
   guid: "888cba96-f178-42b5-b2d9-5cd9efb63974"
