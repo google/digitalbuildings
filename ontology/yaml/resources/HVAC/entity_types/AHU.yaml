@@ -720,9 +720,9 @@ AHU_DFSS_DSP_ECONZ_HPZC_HTZC:
   - HPZC
   - HTZC
 
-AHU_DFSS_DSP_ECONZ_HPZC_HTZC_CO2M_EFSS_STC:
+AHU_DFSS_DSP_ECONZ_HPZC_HTZC_CO2M_EFSS_STC_ZSPM:
   guid: "8451318e-d4a0-44e2-941b-b02aa1185a6a"
-  description: "Single zone AHU with CO2 monitoring and exhaust fan."
+  description: "Single zone AHU with CO2 monitoring, exhaust fan, and static pressure monitoring."
   is_canonical: true
   implements:
   - AHU
@@ -734,6 +734,7 @@ AHU_DFSS_DSP_ECONZ_HPZC_HTZC_CO2M_EFSS_STC:
   - CO2M
   - EFSS
   - STC
+  - ZSPM
 
 AHU_DFSS_ECONMD_HPZC_HT2ZC:
   guid: "c5fe96b8-66b9-4267-8e7e-e4b2801755ff"
