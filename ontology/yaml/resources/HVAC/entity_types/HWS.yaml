@@ -197,19 +197,6 @@ HWS_SWTC_WDPC_WFRC_BYPVPM_PWDT:
   - BYPVPM
   - PWDT
 
-HWS_SWTC_WDPC_WFRC_BYPVPM_PWDT_SESWTC:
-  guid: "6082ec7c-a68b-46f4-bc1b-6437b189d5c9"
-  description: "Primary secondary heating water system with operable decoupler and secondary loop supply water temperature control."
-  is_canonical: true
-  implements: 
-    - HWS
-    - SWTC
-    - WDPC
-    - WFRC
-    - BYPVPM
-    - PWDT
-    - SESWTC
-
 HWS_SWTC_WDPC_SWTCSCM_WDPCSCM:
   guid: "d595b71d-dff7-4929-8d5b-28f0cfe251fb"
   description: "Simple heating water system with supply temp and differential pressure control and with supervisor control mode types (machine learning)."
