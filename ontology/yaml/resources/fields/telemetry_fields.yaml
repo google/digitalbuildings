@@ -229,6 +229,9 @@ literals:
 - carbon_filter_differential_pressure_sensor:
     fixed_min: 0.0
     fixed_max: 100.0
+- charged_energy_accumulator:
+    fixed_min: 0.0
+    flexible_max: 36000000000000.0
 - chilled_return_water_diverting_valve_percentage_command:
     fixed_min: 0.0
     fixed_max: 100.0
@@ -379,6 +382,9 @@ literals:
 - chilled_water_valve_voltage_sensor:
     flexible_min: 0.0
     flexible_max: 120.0
+- chilled_water_volume_accumulator:
+    flexible_min: 0
+    flexible_max: 100000
 - circuitbreaker_status:
   - ON
   - OFF
@@ -600,6 +606,9 @@ literals:
 - condensing_water_valve_percentage_sensor:
     fixed_min: 0.0
     fixed_max: 100.0
+- condensing_water_volume_accumulator:
+    flexible_min: 0
+    flexible_max: 100000
 - conference_call_status:
   - ACTIVE
   - INACTIVE
@@ -787,6 +796,8 @@ literals:
 - discharge_air_flowrate_status:
   - ON
   - OFF
+  - PRESENT
+  - ABSENT
 - discharge_air_heating_percentage_command:
     fixed_min: 0.0
     fixed_max: 100.0
@@ -908,6 +919,9 @@ literals:
 - discharge_pressure_setpoint:
     flexible_min: -34473.78945
     flexible_max: 344737.8945
+- discharged_energy_accumulator:
+    fixed_min: 0.0
+    flexible_max: 36000000000000.0
 - dishwasher_run_status:
   - ON
   - OFF
@@ -1709,6 +1723,12 @@ literals:
 - heat_recovery_supply_water_temperature_sensor:
     flexible_min: 255.9259259
     flexible_max: 338.7037037
+- heat_recovery_valve_percentage_command:
+    fixed_min: 0
+    fixed_max: 100.0
+- heat_recovery_valve_voltage_command:
+    flexible_min: 0
+    flexible_max: 120.0
 - heat_recovery_water_flowrate_sensor:
     flexible_min: -0.000315451
     flexible_max: 0.315451
@@ -1777,6 +1797,9 @@ literals:
     flexible_min: -34473.78945
     flexible_max: 344737.8945
 - heating_return_water_temperature_sensor:
+    flexible_min: 255.9259259
+    flexible_max: 380.3703704
+- heating_return_water_temperature_setpoint:
     flexible_min: 255.9259259
     flexible_max: 380.3703704
 - heating_run_command: # for ASHP
@@ -1987,6 +2010,12 @@ literals:
 - high_gas_pressure_alarm: # For natural gas specifically
   - ACTIVE
   - INACTIVE
+- high_heater_level_command:
+  - ON
+  - OFF
+- high_heater_level_status:
+  - ON
+  - OFF
 - high_heating_air_flowrate_alarm:
   - ACTIVE
   - INACTIVE
@@ -2011,6 +2040,21 @@ literals:
 - high_level_status:
   - PRESENT
   - ABSENT
+- high_limit_discharge_occupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_discharge_occupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_discharge_unoccupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_discharge_unoccupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- high_limit_heating_water_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - high_limit_illuminance_setpoint:
     flexible_min: 0.0
     flexible_max: 5000.0
@@ -2035,6 +2079,9 @@ literals:
 - high_limit_supply_air_heating_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 94.38948864
+- high_limit_supply_air_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - high_limit_zone_air_co_concentration_setpoint:
     flexible_min: 0.00035
     flexible_max: 0.0015
@@ -2047,6 +2094,9 @@ literals:
 - high_limit_zone_air_no2_concentration_setpoint:
     fixed_min: 0.0
     flexible_max: 0.0005
+- high_limit_zone_air_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 308.1481481
 - high_mixed_air_temperature_alarm:
   - ACTIVE
   - INACTIVE
@@ -2191,6 +2241,9 @@ literals:
 - humidifier_run_time_accumulator:
     fixed_min: 0.0
     flexible_max: 1.25
+- humidifier_voltage_command:
+    flexible_min: 0.0
+    flexible_max: 100.0
 - illuminance_sensor:
     flexible_min: 0.0
     flexible_max: 5000.0
@@ -2319,6 +2372,9 @@ literals:
     flexible_min: 255.9259259
     flexible_max: 338.7037037
 - leaving_heat_recovery_air_temperature_sensor:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
+- leaving_heat_recovery_air_temperature_setpoint:
     flexible_min: 255.9259259
     flexible_max: 338.7037037
 - leaving_heat_recovery_coil_temperature_sensor:
@@ -2511,6 +2567,12 @@ literals:
 - low_gas_pressure_alarm: # For natural gas specifically
   - ACTIVE
   - INACTIVE
+- low_heater_level_command:
+  - ON
+  - OFF
+- low_heater_level_status:
+  - ON
+  - OFF
 - low_heating_air_flowrate_alarm:
   - ACTIVE
   - INACTIVE
@@ -2541,15 +2603,33 @@ literals:
 - low_limit_differential_pressure_setpoint:
     flexible_min: -34473.78945
     flexible_max: 344737.8945
+- low_limit_discharge_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_occupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_occupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_unoccupied_cooling_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
+- low_limit_discharge_unoccupied_heating_air_flowrate_setpoint:
+    flexible_min: 0.0
+    flexible_max: 47.19474432
 - low_limit_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 0.315451
+- low_limit_heating_water_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - low_limit_illuminance_setpoint:
     flexible_min: 0.0
     flexible_max: 5000.0
-- low_limit_mechanical_cooling_differential_pressure_sensor:
-    flexible_min: -34473.78945
-    flexible_max: 344737.8945
 - low_limit_mechanical_cooling_differential_pressure_setpoint:
     flexible_min: -34473.78945
     flexible_max: 344737.8945
@@ -2571,6 +2651,9 @@ literals:
 - low_limit_supply_air_static_pressure_setpoint:
     flexible_min: -249.080024
     flexible_max: 249.080024
+- low_limit_supply_air_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 338.7037037
 - low_limit_supply_air_ventilation_flowrate_setpoint:
     flexible_min: 0.0
     flexible_max: 94.38948864
@@ -2589,6 +2672,9 @@ literals:
 - low_limit_zone_air_o2_percentage_setpoint:
     fixed_min: 0.0
     fixed_max: 100.0
+- low_limit_zone_air_temperature_setpoint:
+    flexible_min: 255.9259259
+    flexible_max: 308.1481481
 - low_mechanical_heating_differential_pressure_alarm:
   - ACTIVE
   - INACTIVE
@@ -2688,6 +2774,9 @@ literals:
 - low_water_pressure_alarm:
   - ACTIVE
   - INACTIVE
+- low_water_temperature_alarm:
+  - ACTIVE
+  - INACTIVE
 - low_zone_air_o2_percentage_alarm:
   - ACTIVE
   - INACTIVE
@@ -2767,6 +2856,12 @@ literals:
     flexible_min: -34473.78945
     flexible_max: 344737.8945
 - medium_discharge_fan_speed_command:
+  - ON
+  - OFF
+- medium_heater_level_command:
+  - ON
+  - OFF
+- medium_heater_level_status:
   - ON
   - OFF
 - medium_smoke_intensity_alarm: # for aspirating type smoke detectors
@@ -4051,6 +4146,8 @@ literals:
 - supply_air_flowrate_status:
   - ON
   - OFF
+  - PRESENT
+  - ABSENT
 - supply_air_heating_temperature_setpoint:
     flexible_min: 255.9259259
     flexible_max: 338.7037037
@@ -4333,6 +4430,11 @@ literals:
 - ultraviolet_lamp_run_status:
   - ON
   - OFF
+- user_occupancy_override_command:
+  - DISABLED
+  - ENABLED
+  - OCCUPIED
+  - UNOCCUPIED
 - user_occupancy_override_status:
   - DISABLED
   - ENABLED

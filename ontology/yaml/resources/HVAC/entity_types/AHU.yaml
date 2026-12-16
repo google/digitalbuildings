@@ -1040,6 +1040,20 @@ AHU_DFSS_DSP_DX2DC_ECOND_EFSS_HT2DC:
   - EFSS
   - HT2DC
 
+AHU_DFSS_CHWDTC_CHWDT_CLPM_UV_CO2C_DFM:
+  guid: "f003111a-ace6-4fc0-9d9f-2e0765bd2abd"
+  description: "AHU with chilled water discharge temperature control, single speed discharge fan, CO2 control, and UV."
+  is_canonical: true
+  implements:
+  - AHU
+  - DFSS
+  - CHWDTC
+  - CHWDT
+  - CLPM
+  - UV
+  - CO2C
+  - DFM
+
 AHU_CO2C_DFSS_DSP_ECONZ_HPZC:
   guid: "68517941-59ce-4166-8321-186727514003"
   description: "Single zone AHU."
@@ -1133,6 +1147,22 @@ AHU_BPC_CHWDC_DFSS_DSP_ECOND_HTDC_ZSPC:
   - ECOND
   - HTDC
   - ZSPC
+
+AHU_DFVSFC_CHWDC_HT3HMLDTC_ECOND_UV_CO2C2X_ZHM_ZTM_DAIDPC:
+  guid: "82fc710e-08ea-4e6c-bb34-44938afaf870"
+  description: "Single zone AHU with variable speed discharge fan, chilled water, multi-level heating, economizing, discharge air damper, and CO2 control."
+  is_canonical: true
+  implements:
+  - AHU
+  - DFVSFC
+  - CHWDC
+  - HT3HMLDTC
+  - ECOND
+  - UV
+  - CO2C2X
+  - ZHM
+  - ZTM
+  - DAIDPC
 
 AHU_CO2C_DFSS_DSP_DXZC_ECONZ_HTZC:
   guid: "1ae90f4a-a5ef-4ea5-b0a3-94b1452d1ec6"
@@ -3220,7 +3250,21 @@ AHU_BSPC_CHWSC_ECON_EFSS_EFSS4X_EFVSC_EFVSC4X_FDPM_HWSC_MOAFC_SFSS2X_SFVSC2X_SSP
   - SFVSC2X
   - SSPC
 
-
+AHU_SFVSC2X_RFVSC2X_CHWSC_HWSC_ECON_EDBPC_SSPC_SAIDC_RAIDC:
+  guid: "6ecf43b9-1a57-4c5e-8a00-a3777a48163f"
+  description: "Multi-zone AHU with multiple supply/return fans."
+  is_canonical: true
+  implements:
+  - AHU
+  - SFVSC2X
+  - RFVSC2X
+  - CHWSC
+  - HWSC
+  - ECON
+  - EDBPC
+  - SSPC
+  - SAIDC
+  - RAIDC
 
 AHU_BSPC_ECON_EFSS_SFSS_SFVSC_SSPC:
   guid: "700607e5-6200-4401-880e-ccb125ba0b89"
@@ -5211,6 +5255,22 @@ AHU_SFSS_SFMSC_SFVSC_FDPM_CHWSC_RTM_RACO2C_SSPC_VOADM2X_SAIDC3X:
   - VOADM2X
   - SAIDC3X
 
+AHU_SFVSFC_CHWSC_CHWDT_CLPM_ECON_UV_RACO2C_RHM_RTC:
+  guid: "2854e7f4-151d-402c-a2d8-ac42cf8fe68e"
+  description: "AHUs with variable speed supply fan, chilled water temperature control, economizer, UV control, and return air condition monitoring and control."
+  is_canonical: true
+  implements:
+  - AHU
+  - SFVSFC
+  - CHWSC
+  - CLPM
+  - CHWDT
+  - ECON
+  - UV
+  - RACO2C
+  - RHM
+  - RTC
+
 AHU_DSP_DSPC_DFVSC_EFVSC_ECONZ_DXZC_HTZC_ZSPM:
   guid: "aa9b80a4-e4cc-4363-8796-741740469c75"
   description: "Multizone AHU with heating and cooling coils"
@@ -6027,6 +6087,35 @@ AHU_SFVSC3X_EFVSC3X_CHWSC_BSPC3X_SSPC_ECON2X_FDPM2X:
   - ECON2X
   - FDPM2X
 
+AHU_SFVSC_EFVSC_DX6SC_HWSC_ECONM_BSPC_SSPC_SARC:
+  guid: "4199627a-8d85-472d-8eb4-dee5fcf98ce7"
+  description: "Multi-zone AHU with supply and exhaust fan control, six stage compressor control, heating water coil control, economizer control, building and supply static pressure control, and supply air reset control."
+  is_canonical: true
+  implements:
+  - AHU
+  - SFVSC
+  - EFVSC
+  - DX6SC
+  - HWSC
+  - ECONM
+  - BSPC
+  - SSPC
+  - SARC
+
+AHU_SFVSC_EFVSC_DX4SC_ECONM_BSPC_SSPC_SARC:
+  guid: "e143e0c0-83ee-4dc8-bc2f-ff1ea3268158"
+  description: "Multi-zone AHU with four stage compressor control, mixed temperature economizer control, variable speed supply and exhaust fans, and building and supply static pressure control."
+  is_canonical: true
+  implements:
+  - AHU
+  - SFVSC
+  - EFVSC
+  - DX4SC
+  - ECONM
+  - BSPC
+  - SSPC
+  - SARC
+
 ###################################
 ### Existing Non-standard Types ###
 ###################################
@@ -6269,6 +6358,20 @@ AHU_NON_CANONICAL_TYPE_46:
   - INCOMPLETE
   uses:
   - exhaust_air_damper_command
+
+AHU_BSPC_DX2SC_ECON_EFSS_EFVSC_HWSC_SFSS_SFVSC_SSPC_NONCANONICAL_1:
+  guid: "fac7f525-7867-44e2-b53c-338c0174362f"
+  description: "Multi-zone air handler with two stage compressor and heating water valve. Writeback point and exhaust damper point additions."
+  implements:
+  - AHU_BSPC_DX2SC_ECON_EFSS_EFVSC_HWSC_SFSS_SFVSC_SSPC
+  - INCOMPLETE
+  uses:
+  - exhaust_air_damper_command
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
 
 AHU_NON_CANONICAL_TYPE_47:
   guid: "2b337ced-6542-48aa-8440-42f40dde61d5"
@@ -6692,6 +6795,72 @@ AHU_DX2SC_HWSC_ECONM_EFVSC_SFVSC_SSPC_SARC_BSPC_NONCANONICAL_1:
   - run_command
   - supervisor_control_mode_1
   - supervisor_control_mode_2
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
+
+
+AHU_BSPC_DX4SC_ECON_EFSS_EFVSC_HWSC_SFSS_SFVSC_SSPC_NONCANONICAL_1:
+  guid: "ed7482a8-1828-47a6-8f02-1f53ff40dcd5"
+  description: "Multi-zone AHU with four stage compressor cooling control and heating water valve control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_BSPC_DX4SC_ECON_EFSS_EFVSC_HWSC_SFSS_SFVSC_SSPC
+  uses:
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
+
+AHU_SS_SARC_BSPC_ECON_MTM_SFSS_SSPC_DX2SC_EFSS_EFVSC_NONCANONICAL_1:
+  guid: "a40420cf-38a3-4adc-b6fe-ce21ffcbe2f0"
+  description: "Multi-zone, cooling only AHU with two stage compressor and static pressure control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_SS_SARC_BSPC_ECON_MTM_SFSS_SSPC_DX2SC_EFSS_EFVSC
+  uses:
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
+
+AHU_BSPC_DX2SC_ECONM_EFSS_EFVSC_SFSS_SFVSC_SSPC_SARC_NONCANONICAL_1:
+  guid: "2199cf65-6572-4690-b294-d22305628fcd"
+  description: "Multi-zone, cooling only AHU with two stage compressor, variable speed supply and exhaust fans, and static pressure control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_BSPC_DX2SC_ECONM_EFSS_EFVSC_SFSS_SFVSC_SSPC_SARC
+  uses:
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
+
+AHU_BSPC_DX4SC_ECONM_EFSS_EFVSC_PHWSC_SFSS2X_SFVSC2X_SSPC_SARC_NONCANONICAL_1:
+  guid: "07380714-6cbe-405e-a8e3-4bbac11ccedb"
+  description: "Multi-zone AHU with four stage compressor, preheating, variable speed dual-supply and exhaust fans, and static pressure control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_BSPC_DX4SC_ECONM_EFSS_EFVSC_PHWSC_SFSS2X_SFVSC2X_SSPC_SARC
+  uses:
+  - supervisor_control_mode
+  - supervisor_run_command
+  - supervisor_supply_air_static_pressure_setpoint
+  - supervisor_supply_air_temperature_setpoint
+  - supervisor_outside_air_damper_percentage_command
+
+AHU_BSPC_DXSC_ECON_EFSS_EFVSC_PHWSC_SFSS_SFVSC_SSPC_STC_NONCANONICAL_1:
+  guid: "1008bd51-65c5-4bb1-b46e-4847728f2566"
+  description: "Multi-zone AHU with single stage compressor, preheating, variable speed supply and exhaust fans, and static pressure control. Writeback point additions."
+  is_canonical: false
+  implements:
+  - AHU_BSPC_DXSC_ECON_EFSS_EFVSC_PHWSC_SFSS_SFVSC_SSPC_STC
+  uses:
+  - supervisor_control_mode
   - supervisor_run_command
   - supervisor_supply_air_static_pressure_setpoint
   - supervisor_supply_air_temperature_setpoint
