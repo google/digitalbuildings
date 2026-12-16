@@ -47,6 +47,15 @@ DMP_EDPM:
   - DMP
   - EDPM
 
+DMP_EPC_EDPM:
+  guid: "b59790b4-b1d6-48aa-84b9-ba2d052db040"
+  description: "Exhaust damper percentage monitoring."
+  is_canonical: true
+  implements:
+  - DMP
+  - EPC
+  - EDPM
+
 DMP_ED:
   guid: "f94434b4-3b01-4a69-a31c-9cc6e1afbc64"
   description: "Exhaust control damper."
