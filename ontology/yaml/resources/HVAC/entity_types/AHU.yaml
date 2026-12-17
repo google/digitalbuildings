@@ -6865,3 +6865,64 @@ AHU_BSPC_DXSC_ECON_EFSS_EFVSC_PHWSC_SFSS_SFVSC_SSPC_STC_NONCANONICAL_1:
   - supervisor_supply_air_static_pressure_setpoint
   - supervisor_supply_air_temperature_setpoint
   - supervisor_outside_air_damper_percentage_command
+
+AHU_DFSS_DSP_DXZC_ECONZ_EFSS2X_HT2ZC_CO2C:
+  guid: "57bc139d-86be-4f98-b2d3-aae3637dbce5"
+  description: "Single zone AHU with dual setpoint zone control, DX cooling, economizer, dual exhaust fans, two-stage heating, and CO2 control."
+  is_canonical: true
+  implements:
+  - AHU
+  - DFSS
+  - DSP
+  - DXZC
+  - ECONZ
+  - EFSS2X
+  - HT2ZC
+  - CO2C
+
+AHU_BSPC_DX4SC_ECONM_EFSS_EFVSC_OADSCM_OAPFM_PHWSC_RUNSCM_SAIDC_SARC_SFSS2X_SFVSC2X_SSPC_SSPCSCM_STCSCM_ZOS:
+  guid: "8c1d16c1-d4a5-4998-99a8-bc847cc3f7ff"
+  description: "Multi-zone AHU with building static pressure, 4-stage DX cooling, mixed-air economizer, variable speed exhaust and dual supply fans, preheat, supply isolation damper, OA panel filter alarm, zone occupancy monitoring, and supervisory control."
+  is_canonical: true
+  implements:
+  - AHU
+  - BSPC
+  - DX4SC
+  - ECONM
+  - EFSS
+  - EFVSC
+  - OADSCM
+  - OAPFM
+  - PHWSC
+  - RUNSCM
+  - SAIDC
+  - SARC
+  - SFSS2X
+  - SFVSC2X
+  - SSPC
+  - SSPCSCM
+  - STCSCM
+  - ZOS
+
+AHU_BSPC_DXSC_ECON_EFSS_EFVSC_OADSCM_OAPFM_PHWSC_RUNSCM_SAIDC_SFSS_SFVSC_SSPC_SSPCSCM_STC_STCSCM:
+  guid: "c24a30a9-586f-4d86-b8af-20271af7ae3c"
+  description: "Multi-zone AHU with building static pressure, DX cooling, economizer, variable speed exhaust and supply fans, preheat, supply isolation damper, OA panel filter alarm, and supervisory control."
+  is_canonical: true
+  implements:
+  - AHU
+  - BSPC
+  - DXSC
+  - ECON
+  - EFSS
+  - EFVSC
+  - OADSCM
+  - OAPFM
+  - PHWSC
+  - RUNSCM
+  - SAIDC
+  - SFSS
+  - SFVSC
+  - SSPC
+  - SSPCSCM
+  - STC
+  - STCSCM

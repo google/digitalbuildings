@@ -74,6 +74,8 @@ AHU:
   - smoke_alarm
   - emergency_alarm
   - filter_alarm
+  - failed_alarm
+  - run_mode
 
 HX:
   guid: "9aa0dd1a-851c-4d4e-90da-6804c4f8b9f9"
