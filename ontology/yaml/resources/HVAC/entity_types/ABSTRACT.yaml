@@ -10936,9 +10936,3 @@ RUNSCM:
   opt_uses:
   - supervisor_alarm
 
-OAIDM:
-  guid: "17d6ba68-c6d1-43ba-890c-4cd151cb0628"
-  description: "Outside air isolation damper status monitoring."
-  is_abstract: true
-  uses:
-  - outside_air_isolation_damper_status

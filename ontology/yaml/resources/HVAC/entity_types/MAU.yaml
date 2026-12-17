@@ -1214,7 +1214,7 @@ MAU_SFSS_SFVSC_HTSC_BPC_SHM_NONCANONICAL_2:
   uses:
   - humidification_run_command
 
-MAU_DFSS_DFVSC_DFFC_DTC_HWDDC_DXDDC_OAIDM_ZTM:
+MAU_DFSS_DFVSC_DFFC_DTC_HWDDC_DXDDC_OADM_ZTM:
   guid: "805876c5-b9dd-49ce-997c-a1a2a01e781f"
   description: "Single zone variable speed MAU with discharge flow and temperature control, hydronic/DX dual-setpoint discharge control, OA isolation damper monitoring, and zone temperature monitoring."
   is_canonical: true
@@ -1226,5 +1226,5 @@ MAU_DFSS_DFVSC_DFFC_DTC_HWDDC_DXDDC_OAIDM_ZTM:
   - DTC
   - HWDDC
   - DXDDC
-  - OAIDM
+  - OADM
   - ZTM
