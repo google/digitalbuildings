@@ -79,7 +79,7 @@ class ConfigFolder(findings_lib.Findings):
     self._namespace_name = self._GetNamespaceFromPath()
     if self._namespace_name is None:
       raise RuntimeError(
-          'Cannot get a valid namespace name for {self._folderpath}'
+          f'Cannot get a valid namespace name for {self._folderpath}'
       )
     self._local_namespace = None
 

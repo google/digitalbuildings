@@ -435,7 +435,7 @@ class InstanceParser:
     """
     for key in block.keys():
       if key in self._validated_entities:
-        raise ValueError('Duplicate key {key}')
+        raise ValueError(f'Duplicate key {key}')
       self._ValidateEntityContent(block.get(key))
     self._validated_entities.update(block.data)
 
